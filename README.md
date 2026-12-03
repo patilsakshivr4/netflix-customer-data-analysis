@@ -16,3 +16,8 @@ Cleaned and analysed a Netflix customer dataset using Python, Pandas and MySQL.
 
 ## Tools
 Python, Pandas, MySQL
+
+## Screenshots
+<img width="1610" height="545" alt="Screenshot 2026-12-03 170117" src="https://github.com/user-attachments/assets/416fe558-e662-4c34-9605-18450141b630" />
+<img width="1591" height="403" alt="Screenshot 2026-12-03 165440" src="https://github.com/user-attachments/assets/aaa96dea-7183-4de3-abe0-29e6a6079d48" />
+
